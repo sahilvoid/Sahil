@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "sahilvoid",
     "public": ".",
     "ignore": [
       "firebase.json",
